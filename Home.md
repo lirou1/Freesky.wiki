@@ -1,4 +1,4 @@
-![](https://github.com/lirou1/git/blob/master/1.jpg)# 详细要求：
+# 详细要求：
 ### (2)团队名称(1分)
      团队名称：MG TEAM
 ### (3)团队成员介绍（学号，姓名或昵称，照片，个人主页/Github地址，技术特长）（2分） 注：必须提供本队中担任项目管理角色的同学的Github地址
@@ -15,8 +15,7 @@
 
 
 ### (4)团队成员合照（1分）
-    ![](https://github.com/lirou1/git/blob/master/1.jpg)
-
+   ![](https://github.com/lirou1/git/blob/master/1.jpg)
 ### (5)团队成员角色(开发，需求，测试，还是项目管理)（2分）
     开发:张倩倩，梁琳
     需求：黄雨纯，卢欣余
